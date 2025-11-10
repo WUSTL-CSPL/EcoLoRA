@@ -1,0 +1,5 @@
+{
+    "description": "default",
+    "prompt_input": "Instruction: {instruction}\nInput: {input}\nAnswer: ",
+    "response_split": "Answer: "    
+}
